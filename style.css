@@ -1,0 +1,44 @@
+body{
+    background: #0f172a;
+    color: beige;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 15px;
+  width: 300px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.strength-bar {
+  height: 10px;
+  background: #334155;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+#strength-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  font-size: 0.9rem;
+}
